@@ -71,7 +71,7 @@
     "@types/semver": "7.8.0",
     "@vitejs/plugin-react": "^6.1.2",
     "@vitest/ui": "^4.0.16",
-    "axe-core": "^4.14.0",
+    "axe-core": "^4.14.1",
     "axe-playwright": "^2.2.2",
     "eslint": "^10.15.0",
     "eslint-config-next": "16.4.3",
