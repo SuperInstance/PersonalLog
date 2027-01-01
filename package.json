@@ -55,7 +55,7 @@
     "next": "16.4.6",
     "onnxruntime-web": "1.31.1",
     "react": "^19.3.0",
-    "react-dom": "^19.3.0",
+    "react-dom": "^19.3.1",
     "tailwind-merge": "^3.7.0",
     "web-vitals": "6.2.3"
   },
